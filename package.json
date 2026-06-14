@@ -1,0 +1,39 @@
+{
+  "name": "python-path-resolver",
+  "publisher": "OliverSmith",
+  "displayName": "Python Path Resolver",
+  "description": "My first extension",
+  "version": "0.0.5",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oliversmith15/python-path-resolver.git"
+  },
+  "qna": false,
+  "engines": {
+    "vscode": "^1.120.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [{
+      "command": "python-path-resolver.helloWorld",
+      "title": "Hello World"
+    }]
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "pretest": "npm run lint",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.120.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "eslint": "^9.39.3",
+    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}
